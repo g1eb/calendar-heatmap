@@ -256,7 +256,7 @@ var calendarHeatmap = {
           .domain([-0.15 * max_value, max_value]);
         return color(d.total) || '#ff4500';
       })
-      .on('click', function(d) {
+      .on('click', function(event, d) {
         if (calendarHeatmap.in_transition) { return; }
 
         // Set in_transition flag
@@ -276,7 +276,7 @@ var calendarHeatmap = {
         calendarHeatmap.drawChart();
       })
       .style('opacity', 0)
-      .on('mouseover', function(d) {
+      .on('mouseover', function(event, d) {
         if (calendarHeatmap.in_transition) { return; }
 
         // Construct tooltip
@@ -389,7 +389,7 @@ var calendarHeatmap = {
         return yearScale(d.year());
       })
       .attr('y', calendarHeatmap.settings.label_padding / 2)
-      .on('mouseenter', function(year_label) {
+      .on('mouseenter', function(event, year_label) {
         if (calendarHeatmap.in_transition) { return; }
 
         calendarHeatmap.items.selectAll('.item-block-year')
@@ -409,7 +409,7 @@ var calendarHeatmap = {
           .ease(d3.easeLinear)
           .style('opacity', 1);
       })
-      .on('click', function(d) {
+      .on('click', function(event, d) {
         if (calendarHeatmap.in_transition) { return; }
 
         // Set in_transition flag
@@ -500,7 +500,7 @@ var calendarHeatmap = {
       .attr('fill', function(d) {
         return (d.total > 0) ? color(d.total) : 'transparent';
       })
-      .on('click', function(d) {
+      .on('click', function(event, d) {
         if (calendarHeatmap.in_transition) { return; }
 
         // Don't transition if there is no data to show
@@ -521,7 +521,7 @@ var calendarHeatmap = {
         calendarHeatmap.overview = 'day';
         calendarHeatmap.drawChart();
       })
-      .on('mouseover', function(d) {
+      .on('mouseover', function(event, d) {
         if (calendarHeatmap.in_transition) { return; }
 
         // Pulsating animation
@@ -652,7 +652,7 @@ var calendarHeatmap = {
         return monthScale(i) + (monthScale(i) - monthScale(i - 1)) / 2;
       })
       .attr('y', calendarHeatmap.settings.label_padding / 2)
-      .on('mouseenter', function(d) {
+      .on('mouseenter', function(event, d) {
         if (calendarHeatmap.in_transition) { return; }
 
         var selected_month = moment(d);
@@ -673,7 +673,7 @@ var calendarHeatmap = {
           .ease(d3.easeLinear)
           .style('opacity', 1);
       })
-      .on('click', function(d) {
+      .on('click', function(event, d) {
         if (calendarHeatmap.in_transition) { return; }
 
         // Check month data
@@ -724,7 +724,7 @@ var calendarHeatmap = {
       .text(function(d) {
         return moment(d).format('dddd')[0];
       })
-      .on('mouseenter', function(d) {
+      .on('mouseenter', function(event, d) {
         if (calendarHeatmap.in_transition) { return; }
 
         var selected_day = moment(d);
@@ -817,7 +817,7 @@ var calendarHeatmap = {
         return d.date;
       })
       .attr('offset', 0)
-      .on('click', function(d) {
+      .on('click', function(event, d) {
         if (calendarHeatmap.in_transition) { return; }
 
         // Don't transition if there is no data to show
@@ -872,7 +872,7 @@ var calendarHeatmap = {
         return color(d.value) || '#ff4500';
       })
       .style('opacity', 0)
-      .on('mouseover', function(d) {
+      .on('mouseover', function(event, d) {
         if (calendarHeatmap.in_transition) { return; }
 
         // Get date from the parent node
@@ -946,7 +946,7 @@ var calendarHeatmap = {
         return weekScale(d.week());
       })
       .attr('y', calendarHeatmap.settings.label_padding / 2)
-      .on('mouseenter', function(weekday) {
+      .on('mouseenter', function(event, weekday) {
         if (calendarHeatmap.in_transition) { return; }
 
         calendarHeatmap.items.selectAll('.item-block-month')
@@ -966,7 +966,7 @@ var calendarHeatmap = {
           .ease(d3.easeLinear)
           .style('opacity', 1);
       })
-      .on('click', function(d) {
+      .on('click', function(event, d) {
         if (calendarHeatmap.in_transition) { return; }
 
         // Check week data
@@ -1011,7 +1011,7 @@ var calendarHeatmap = {
       .text(function(d) {
         return moment(d).format('dddd')[0];
       })
-      .on('mouseenter', function(d) {
+      .on('mouseenter', function(event, d) {
         if (calendarHeatmap.in_transition) { return; }
 
         var selected_day = moment(d);
@@ -1101,7 +1101,7 @@ var calendarHeatmap = {
         return d.date;
       })
       .attr('offset', 0)
-      .on('click', function(d) {
+      .on('click', function(event, d) {
         if (calendarHeatmap.in_transition) { return; }
 
         // Don't transition if there is no data to show
@@ -1156,7 +1156,7 @@ var calendarHeatmap = {
         return color(d.value) || '#ff4500';
       })
       .style('opacity', 0)
-      .on('mouseover', function(d) {
+      .on('mouseover', function(event, d) {
         if (calendarHeatmap.in_transition) { return; }
 
         // Get date from the parent node
@@ -1232,7 +1232,7 @@ var calendarHeatmap = {
         return weekScale(d.week());
       })
       .attr('y', calendarHeatmap.settings.label_padding / 2)
-      .on('mouseenter', function(weekday) {
+      .on('mouseenter', function(event, weekday) {
         if (calendarHeatmap.in_transition) { return; }
 
         calendarHeatmap.items.selectAll('.item-block-week')
@@ -1271,7 +1271,7 @@ var calendarHeatmap = {
       .text(function(d) {
         return moment(d).format('dddd')[0];
       })
-      .on('mouseenter', function(d) {
+      .on('mouseenter', function(event, d) {
         if (calendarHeatmap.in_transition) { return; }
 
         var selected_day = moment(d);
@@ -1345,7 +1345,7 @@ var calendarHeatmap = {
         return d.color || calendarHeatmap.color || '#ff4500';
       })
       .style('opacity', 0)
-      .on('mouseover', function(d) {
+      .on('mouseover', function(event, d) {
         if (calendarHeatmap.in_transition) { return; }
 
         // Construct tooltip
@@ -1374,7 +1374,7 @@ var calendarHeatmap = {
         if (calendarHeatmap.in_transition) { return; }
         calendarHeatmap.hideTooltip();
       })
-      .on('click', function(d) {
+      .on('click', function(event, d) {
         if (!!calendarHeatmap.handler && typeof calendarHeatmap.handler == 'function') {
           calendarHeatmap.handler(d);
         }
@@ -1428,7 +1428,7 @@ var calendarHeatmap = {
         return timeScale(i);
       })
       .attr('y', calendarHeatmap.settings.label_padding / 2)
-      .on('mouseenter', function(d) {
+      .on('mouseenter', function(event, d) {
         if (calendarHeatmap.in_transition) { return; }
 
         var selected = itemScale(moment(d));
@@ -1483,7 +1483,7 @@ var calendarHeatmap = {
           text_length = obj.node().getComputedTextLength();
         }
       })
-      .on('mouseenter', function(project) {
+      .on('mouseenter', function(event, project) {
         if (calendarHeatmap.in_transition) { return; }
 
         calendarHeatmap.items.selectAll('.item-block')

@@ -19,7 +19,7 @@
     "tests"
   ],
   "dependencies": {
-    "d3": "^4.10.2",
+    "d3": "^7.9.0",
     "moment": "^2.18.1"
   },
   "keywords": [
