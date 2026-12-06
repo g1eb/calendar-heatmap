@@ -10,22 +10,22 @@ Based on [Calendar View](https://bl.ocks.org/mbostock/4063318) by [Mike Bostock]
 Aaand [D3.js Calendar Heatmap](https://github.com/DKirwan/calendar-heatmap) by [Darragh Kirwan](https://github.com/DKirwan) 
 
 ## Demo
-Click <a href="https://rawgit.com/g1eb/calendar-heatmap/master/" target="_blank">here</a> for a live demo.
+Click <a href="https://g1eb.github.io/calendar-heatmap/" target="_blank">here</a> for a live demo.
 
 ### Global overview
-[![calendar heatmap - global overview](https://raw.githubusercontent.com/g1eb/calendar-heatmap/master/images/screenshot_global_overview.png)](https://rawgit.com/g1eb/calendar-heatmap/master/)
+[![calendar heatmap - global overview](images/screenshot_global_overview.png)](https://g1eb.github.io/calendar-heatmap/)
 
 ### Year overview
-[![calendar heatmap - year overview](https://raw.githubusercontent.com/g1eb/calendar-heatmap/master/images/screenshot_year_overview.png)](https://rawgit.com/g1eb/calendar-heatmap/master/)
+[![calendar heatmap - year overview](images/screenshot_year_overview.png)](https://g1eb.github.io/calendar-heatmap/)
 
 ### Month overview
-[![calendar heatmap - month overview](https://raw.githubusercontent.com/g1eb/calendar-heatmap/master/images/screenshot_month_overview.png)](https://rawgit.com/g1eb/calendar-heatmap/master/)
+[![calendar heatmap - month overview](images/screenshot_month_overview.png)](https://g1eb.github.io/calendar-heatmap/)
 
 ### Week overview
-[![calendar heatmap - week overview](https://raw.githubusercontent.com/g1eb/calendar-heatmap/master/images/screenshot_week_overview.png)](https://rawgit.com/g1eb/calendar-heatmap/master/)
+[![calendar heatmap - week overview](images/screenshot_week_overview.png)](https://g1eb.github.io/calendar-heatmap/)
 
 ### Day overview
-[![calendar heatmap - day overview](https://raw.githubusercontent.com/g1eb/calendar-heatmap/master/images/screenshot_day_overview.png)](https://rawgit.com/g1eb/calendar-heatmap/master/)
+[![calendar heatmap - day overview](images/screenshot_day_overview.png)](https://g1eb.github.io/calendar-heatmap/)
 
 ## Install
 
@@ -121,7 +121,7 @@ var data = [{
 }]
 ```
 
-See [index.html](https://github.com/g1eb/calendar-heatmap/blob/master/index.html) for an example implementation with random data or click <a href="https://rawgit.com/g1eb/calendar-heatmap/master/" target="_blank">here</a> for a live demo.
+See [index.html](index.html) for an example implementation with random data or click <a href="https://g1eb.github.io/calendar-heatmap/" target="_blank">here</a> for a live demo.
 
 ## Angular directive
 
