@@ -1,24 +1,30 @@
 var gulp = require('gulp');
 var concat = require('gulp-concat');
-var cssnano = require('gulp-cssnano');
+var cleanCSS = require('gulp-clean-css');
 var uglify = require('gulp-uglify');
 
-gulp.task('build', ['js', 'css']);
-
-gulp.task('css', function () {
-  gulp.src('src/*.css')
-    .pipe(cssnano())
+function css() {
+  return gulp.src('src/*.css')
+    .pipe(cleanCSS())
     .pipe(concat('calendar-heatmap.min.css'))
     .pipe(gulp.dest('./dist'));
-});
+}
 
-gulp.task('js', function () {
-  gulp.src('src/*.js')
+function js() {
+  return gulp.src('src/*.js')
     .pipe(uglify())
     .pipe(concat('calendar-heatmap.min.js'))
     .pipe(gulp.dest('./dist'));
-});
+}
 
-gulp.task('watch', function() {
-  gulp.watch('src/**/*.+(js|html|css)', ['build']);
-});
+var build = gulp.parallel(js, css);
+
+function watch() {
+  return gulp.watch('src/**/*.+(js|html|css)', build);
+}
+
+exports.css = css;
+exports.js = js;
+exports.build = build;
+exports.watch = watch;
+exports.default = build;
