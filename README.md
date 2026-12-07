@@ -1,5 +1,7 @@
 # Calendar heatmap graph
 
+[![Calendar heatmap graph: screenshot of the live demo](social-preview.png)](https://g1eb.github.io/calendar-heatmap/)
+
 This [d3.js](https://d3js.org/) heatmap representing time series data is used to visualize tracked time over the past year, showing details for each of the days on demand.
 
 Includes a global overview of multiple years and visualizations of year, month, week and day overview with zoom for details-on-demand.  
